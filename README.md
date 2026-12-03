@@ -159,6 +159,7 @@ _Automatically updated from my public GitHub activity — see [update-readme.yml
 A small set of projects kept private. Each is listed by name and stack only.
 
 <!-- PRIVATE-PROJECTS-START -->
+- 🔒 **jikmunn-lead-funnel**  ·  `Python`  ·  updated 2026-12-02  ·  _private, code not public_
 - 🔒 **jikmunn-portfolio**  ·  `TypeScript`  ·  updated 2026-10-17  ·  _private, code not public_
 - 🔒 **jikmunn-portfolio-cms**  ·  `TypeScript`  ·  updated 2026-09-16  ·  _private, code not public_
 <!-- PRIVATE-PROJECTS-END -->
@@ -173,7 +174,7 @@ Work completed in repositories outside my own — merged pull requests, and priv
 - **[mahbubnoyon506/breeze-time](https://github.com/mahbubnoyon506/breeze-time)** — 5 pull requests (5 merged)
 - **[Rubayet-billah/business-portfolio](https://github.com/Rubayet-billah/business-portfolio)** — 1 pull request (1 merged)
 - **[mahbubnoyon506/managing-branches](https://github.com/mahbubnoyon506/managing-branches)** — 1 pull request (1 merged)
-- 🔒 **Chittagong-Club-Ltd**  ·  `PHP`  ·  updated 2026-12-01  ·  _private, code not public_
+- 🔒 **Chittagong-Club-Ltd**  ·  `PHP`  ·  updated 2026-12-02  ·  _private, code not public_
 - 🔒 **Santuaritius-Holidays-Tourism**  ·  `TypeScript`  ·  updated 2026-11-24  ·  _private, code not public_
 - 🔒 **Blueline-ops-agents**  ·  updated 2026-11-15  ·  _private, code not public_
 - 🔒 **Laffoley-Building-Service-CO**  ·  `TypeScript`  ·  updated 2026-10-15  ·  _private, code not public_
