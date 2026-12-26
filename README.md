@@ -159,9 +159,9 @@ _Automatically updated from my public GitHub activity — see [update-readme.yml
 A small set of projects kept private. Each is listed by name and stack only.
 
 <!-- PRIVATE-PROJECTS-START -->
+- 🔒 **jikmunn-portfolio-cms**  ·  `TypeScript`  ·  updated 2026-12-26  ·  _private, code not public_
 - 🔒 **jikmunn-portfolio**  ·  `TypeScript`  ·  updated 2026-12-26  ·  _private, code not public_
 - 🔒 **jikmunn-lead-funnel**  ·  `Python`  ·  updated 2026-12-07  ·  _private, code not public_
-- 🔒 **jikmunn-portfolio-cms**  ·  `TypeScript`  ·  updated 2026-09-16  ·  _private, code not public_
 <!-- PRIVATE-PROJECTS-END -->
 
 <br />
